@@ -2,7 +2,6 @@
 
 namespace App\Providers\Filament;
 
-use Awcodes\LightSwitch\LightSwitchPlugin;
 use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
@@ -59,14 +58,7 @@ class AdminPanelProvider extends PanelProvider
                 Authenticate::class,
             ])
             ->plugins([
-                LightSwitchPlugin::make()
-                    /*->enabledOn([
-                        'auth.email',
-                        'auth.login',
-                        'auth.password',
-                        //'auth.profile',
-                        'auth.register',
-                    ])*/,
+
             ]);
     }
 }

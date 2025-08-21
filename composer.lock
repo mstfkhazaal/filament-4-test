@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "22d1378d3617ed220902a4d62cdcdd5d",
+    "content-hash": "dd2f9cd4e0b778e6e8827d84f073a8a2",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -73,44 +73,53 @@
             "time": "2025-07-30T15:45:57+00:00"
         },
         {
-            "name": "awcodes/light-switch",
-            "version": "v2.0.0",
+            "name": "bezhansalleh/filament-language-switch",
+            "version": "4.0.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/awcodes/light-switch.git",
-                "reference": "c5eb8cb9ca26dcaa38d49e0e8fe6f85994326d74"
+                "url": "https://github.com/bezhanSalleh/filament-language-switch.git",
+                "reference": "e4d9a6fc5ed36977da6bf93fbc1a231429b91e6f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/awcodes/light-switch/zipball/c5eb8cb9ca26dcaa38d49e0e8fe6f85994326d74",
-                "reference": "c5eb8cb9ca26dcaa38d49e0e8fe6f85994326d74",
+                "url": "https://api.github.com/repos/bezhanSalleh/filament-language-switch/zipball/e4d9a6fc5ed36977da6bf93fbc1a231429b91e6f",
+                "reference": "e4d9a6fc5ed36977da6bf93fbc1a231429b91e6f",
                 "shasum": ""
             },
             "require": {
                 "filament/filament": "^4.0",
+                "illuminate/support": "^11.28|^12.0",
                 "php": "^8.2",
-                "spatie/laravel-package-tools": "^1.15.0"
+                "spatie/laravel-package-tools": "^1.9"
             },
             "require-dev": {
+                "larastan/larastan": "^3.0",
                 "laravel/pint": "^1.0",
+                "nunomaduro/collision": "^8.0",
                 "orchestra/testbench": "^9.0|^10.0",
-                "pestphp/pest": "^3.7",
-                "pestphp/pest-plugin-laravel": "^3.0",
-                "pestphp/pest-plugin-livewire": "^3.0",
-                "rector/rector": "^2.0",
-                "spatie/laravel-ray": "^1.29"
+                "pestphp/pest": "^2.0|^3.0",
+                "pestphp/pest-plugin-laravel": "^2.0|^3.0",
+                "pestphp/pest-plugin-livewire": "^2.0|^3.0",
+                "pestphp/pest-plugin-type-coverage": "^2.0|^3.5",
+                "phpstan/extension-installer": "^1.4",
+                "phpstan/phpstan": "^1.0|^2.1",
+                "phpstan/phpstan-deprecation-rules": "^1.0|^2.0",
+                "phpstan/phpstan-phpunit": "^1.0|^2.0",
+                "phpunit/phpunit": "^10.1|^11.0",
+                "rector/rector": "^2.1",
+                "spatie/laravel-ray": "^1.40"
             },
             "type": "library",
             "extra": {
                 "laravel": {
                     "providers": [
-                        "Awcodes\\LightSwitch\\LightSwitchServiceProvider"
+                        "BezhanSalleh\\LanguageSwitch\\LanguageSwitchServiceProvider"
                     ]
                 }
             },
             "autoload": {
                 "psr-4": {
-                    "Awcodes\\LightSwitch\\": "src/"
+                    "BezhanSalleh\\LanguageSwitch\\": "src"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -119,31 +128,34 @@
             ],
             "authors": [
                 {
-                    "name": "Adam Weston",
-                    "email": "awcodes1@gmail.com",
+                    "name": "Bezhan Salleh",
+                    "email": "bezhan_salleh@yahoo.com",
                     "role": "Developer"
                 }
             ],
-            "description": "Plugin to add theme switching (light/dark/system) to the auth pages for Filament Panels",
-            "homepage": "https://github.com/awcodes/light-switch",
+            "description": "Zero config Language Switch(Changer/Localizer) plugin for filamentphp admin",
+            "homepage": "https://github.com/bezhansalleh/filament-language-switch",
             "keywords": [
-                "awcodes",
-                "filament",
-                "laravel",
-                "light-switch",
-                "plugin"
+                "bezhanSalleh",
+                "filament-language-changer",
+                "filament-language-switch",
+                "filament-locale-changer",
+                "filament-localizer",
+                "filament-plugin",
+                "filamentphp",
+                "laravel"
             ],
             "support": {
-                "issues": "https://github.com/awcodes/light-switch/issues",
-                "source": "https://github.com/awcodes/light-switch"
+                "issues": "https://github.com/bezhanSalleh/filament-language-switch/issues",
+                "source": "https://github.com/bezhanSalleh/filament-language-switch/tree/4.0.0"
             },
             "funding": [
                 {
-                    "url": "https://github.com/awcodes",
+                    "url": "https://github.com/bezhanSalleh",
                     "type": "github"
                 }
             ],
-            "time": "2025-08-12T15:52:00+00:00"
+            "time": "2025-08-19T22:55:31+00:00"
         },
         {
             "name": "blade-ui-kit/blade-heroicons",
